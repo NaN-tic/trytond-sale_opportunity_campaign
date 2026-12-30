@@ -317,3 +317,31 @@ msgstr "Crea"
 msgctxt "wizard_button:sale.opportunity.create_campaign,start,end:"
 msgid "Cancel"
 msgstr "Cancel·lat"
+
+msgctxt "field:sale.opportunity.campaign,code:"
+msgid "Code"
+msgstr "Codi"
+
+msgctxt "model:ir.model.button,string:opportunity_lead_button"
+msgid "Create Leads"
+msgstr "Crea iniciatives"
+
+msgctxt "model:sale.opportunity.campaign,string:"
+msgid "Sale Opportunity Campaign"
+msgstr "Campanya"
+
+msgctxt "model:sale.opportunity.campaign-party.party,string:"
+msgid "Sale Opportunity Campaign - Party"
+msgstr "Campanya - Tercer"
+
+msgctxt "model:sale.opportunity.campaign-product.product,string:"
+msgid "Sale Opportunity Campaign - Product"
+msgstr "Campanya - Producte"
+
+msgctxt "model:sale.opportunity.create_campaign.start,string:"
+msgid "Sale Opportunity Create Campaign Start"
+msgstr "Inici de la creació d'una campanya"
+
+msgctxt "model:sale.opportunity.source,string:"
+msgid "Sale Opportunity Source"
+msgstr "Origen de l'oportunitat de venda"
