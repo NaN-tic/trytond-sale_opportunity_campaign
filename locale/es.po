@@ -317,3 +317,31 @@ msgstr "Crear"
 msgctxt "wizard_button:sale.opportunity.create_campaign,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "field:sale.opportunity.campaign,code:"
+msgid "Code"
+msgstr "Código"
+
+msgctxt "model:ir.model.button,string:opportunity_lead_button"
+msgid "Create Leads"
+msgstr "Crear iniciativas"
+
+msgctxt "model:sale.opportunity.campaign,string:"
+msgid "Sale Opportunity Campaign"
+msgstr "Campaña"
+
+msgctxt "model:sale.opportunity.campaign-party.party,string:"
+msgid "Sale Opportunity Campaign - Party"
+msgstr "Campaña - Tercero"
+
+msgctxt "model:sale.opportunity.campaign-product.product,string:"
+msgid "Sale Opportunity Campaign - Product"
+msgstr "Campaña - Producto"
+
+msgctxt "model:sale.opportunity.create_campaign.start,string:"
+msgid "Sale Opportunity Create Campaign Start"
+msgstr "Inicio de la creación de una campaña"
+
+msgctxt "model:sale.opportunity.source,string:"
+msgid "Sale Opportunity Source"
+msgstr "Origen de la oportunidad de venta"
